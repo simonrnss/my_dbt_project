@@ -1,0 +1,13 @@
+
+target/
+dbt_packages/
+logs/
+
+# Python / venv
+venv/
+__pycache__/
+
+# dbt
+dbt_modules/
+logs/
+targets/
